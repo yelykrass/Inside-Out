@@ -27,7 +27,7 @@ public class MomentFormPostView extends View {
         Emotion emotion = EmotionListView.printEmotionList();
 
         MomentRequestDTO momentDTO = new MomentRequestDTO(title, date, description, emotion);
-        CONTROLLER.storeMoment(momentDTO);
+        CONTROLLER.StoreMoment(momentDTO);
         System.out.println("\nMomento vivido añadido correctamente.\n");
 
     }
