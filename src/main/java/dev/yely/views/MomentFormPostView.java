@@ -11,9 +11,9 @@ public class MomentFormPostView extends View {
 
     public static void printStoreMenu() {
 
-        String titleText = "Ingrese el título:";
-        String momentDate = "Ingresa la fecha (dd/mm/year):";
-        String descriptionText = "Ingrese la descripción:";
+        String titleText = "Enter the title:";
+        String momentDate = "Enter the date (dd/mm/year): ";
+        String descriptionText = "Enter the description: ";
 
         System.out.print(titleText);
         String title = SCANNER.next();
@@ -28,7 +28,7 @@ public class MomentFormPostView extends View {
 
         MomentRequestDTO momentDTO = new MomentRequestDTO(title, date, description, emotion);
         CONTROLLER.StoreMoment(momentDTO);
-        System.out.println("\nMomento vivido añadido correctamente.\n");
+        System.out.println("\nMoment lived added correctly.\n");
 
     }
 

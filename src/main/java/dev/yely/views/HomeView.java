@@ -4,17 +4,19 @@ public class HomeView extends View {
 
   public static void printMenu() {
 
-    String text = """
-        My diario:
-        1. Añadir momento
-        2. Ver todos los momentos disponibles
-        3. Eliminar un momento
-        4. Filtrar los momentos
-        5. Salir
-        Seleccione una opción:
+    String mainMenu = """
+        My diary:
+               1. Add momentum
+               2. See all available times
+               3. Delete a moment
+               4. Filter the moments
+               5. Export to CSV
+               6. Exit
+
+               Select an option:
         """;
 
-    System.out.println(text);
+    System.out.println(mainMenu);
 
     int option = SCANNER.nextInt();
 

@@ -7,18 +7,18 @@ public class EmotionListView extends View {
     public static Emotion printEmotionList() {
         int orderNum = 1;
 
-        System.out.println("Seleccionar una emocion: ");
+        System.out.println("Select an emotion:");
 
         for (Emotion emotion : Emotion.values()) {
             System.out.println(orderNum + ". " + emotion);
             orderNum++;
         }
 
-        System.out.print("\nIngrese su opcion: ");
+        System.out.print("\nEnter your option: ");
         int option = SCANNER.nextInt();
 
         if (option < 1 || option > Emotion.values().length) {
-            System.out.println("Numero de emocion incorrecto! Prueba de nuevo.");
+            System.out.println("Number of emotion is wrong! Try again.");
             option = 0;
             printEmotionList();
         }
