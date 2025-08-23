@@ -1,49 +1,73 @@
 package dev.yely.models;
 
-public class Moment {
-    private String title;
-    private String momentDate;
-    private String description;
-    private Long propertyId;
+import java.time.LocalDate;
+import java.time.LocalDateTime;
 
-    public Moment(String title, String momentDate, String description, Long propertyId) {
+public class Moment {
+    private String id;
+    private String title;
+    private LocalDate date;
+    private String description;
+    private Emotion emotion;
+    private LocalDateTime recordDate;
+    private LocalDateTime updateDate;
+
+    public Moment(String title, LocalDate date, String description, Emotion emotion) {
         this.title = title;
-        this.momentDate = momentDate;
+        this.date = date;
         this.description = description;
-        this.propertyId = propertyId;
+        this.emotion = emotion;
     }
 
-    // Getter
+    public LocalDateTime getUpdateDate() {
+        return updateDate;
+    }
+
+    public void setUpdateDate(LocalDateTime updateDate) {
+        this.updateDate = updateDate;
+    }
+
+    public LocalDateTime getRecordDate() {
+        return recordDate;
+    }
+
+    public void setRecordDate(LocalDateTime recordDate) {
+        this.recordDate = recordDate;
+    }
+
+    public String getId() {
+        return id;
+    }
+
     public String getTitle() {
         return title;
     }
 
-    public String getMomentDate() {
-        return momentDate;
+    public LocalDate getDate() {
+        return date;
     }
 
     public String getDescription() {
         return description;
     }
 
-    public Long propertyId() {
-        return propertyId;
+    public Emotion getEmotion() {
+        return emotion;
     }
-    // Setter
 
     public void setTitle(String title) {
         this.title = title;
     }
 
-    public void setMomentDate(String momentDate) {
-        this.momentDate = momentDate;
+    public void setDate(LocalDate date) {
+        this.date = date;
     }
 
     public void setDescription(String description) {
         this.description = description;
     }
 
-    public void setPropertyId(Long propertyId) {
-        this.propertyId = propertyId;
+    public void setEmotion(Emotion emotion) {
+        this.emotion = emotion;
     }
 }
